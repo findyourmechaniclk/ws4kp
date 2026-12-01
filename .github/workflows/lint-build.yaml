@@ -2,6 +2,7 @@ name: lint-build
 
 # check that pull requests pass lint and produce a build, nothing is published
 on:
+  workflow_dispatch:
   pull_request:
 
 permissions:
